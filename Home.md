@@ -10,7 +10,7 @@ From sleek minimalist designs to plush, cozy seating options, Vento Furniture of
 
 ## Explore the Sofa Sets Collection
 
-At the heart of Vento’s offerings is its wide range of [**[sofa sets](https://ventofurniture.com/product-category/sofa-sets/)**](https://ventofurniture.com/product-category/sofa-sets/), designed to transform your living room into a space of relaxation and sophistication.
+At the heart of Vento’s offerings is its wide range of [**[furnitures chair couch sofa sets price in Nigeria ](https://ventofurniture.com/product-category/sofa-sets/)**], designed to transform your living room into a space of relaxation and sophistication.
 
 Whether you're looking for a classic 3-seater for cozy family nights or a spacious sectional to host guests in style, Vento’s sofa sets are crafted with top-tier materials and ergonomic comfort in mind. Key features include:
 
