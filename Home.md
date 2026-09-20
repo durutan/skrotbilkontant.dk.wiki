@@ -21,3 +21,4 @@ Ejer du en ældre dieselbil, der er blevet dyr i afgifter eller svær at køre i
 
 Klar til at skrotte?
 Besøg vores hjemmeside eller ring til os i dag for et uforpligtende tilbud. Vi sidder klar til at give dig den bedste service på Sjælland!
+[Selman Özel ](https://about.me/selmanozel)
