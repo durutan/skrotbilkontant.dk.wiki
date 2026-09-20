@@ -8,7 +8,7 @@ Vi ved, at din bil har haft en værdi, og derfor kæmper vi for at give dig den 
 Mange bilejere er i tvivl om processen omkring en skrotpræmie bil. Hos Skrotbil Kontant har vi fjernet alt det besværlige papirarbejde. Vi guider dig igennem den digitale afmelding, så du er sikker på, at alt foregår efter bogen. Det har aldrig været lettere at få en god skrotningspræmie.
 
 Lokale eksperter: Skrotpræmie bil Nørre Alslev og omegn
-Vi dækker hele regionen, og har du brug for en hurtig afhentning og en god [skrotpræmie bil Nørre Alslev ](https://skrotbilkontant.dk/hoejeste-skrotpraemie/), så er vi lige i nærheden. Vi kender lokalområdet og kan ofte rykke ud med kort varsel, så du ikke skal vente dagevis på at slippe af med din skrotbil.
+Vi dækker hele regionen, og har du brug for en hurtig afhentning og en god skrotpræmie bil Nørre Alslev , så er vi lige i nærheden. Vi kender lokalområdet og kan ofte rykke ud med kort varsel, så du ikke skal vente dagevis på at slippe af med din skrotbil.
 
 ## Skrotning af bil med plader? Ingen problem!
 Ejer du en bil, der stadig kører, eller står den som en skrotning af bil med plader? Vi håndterer det hele. Vi sørger for korrekt afmelding af dine nummerplader hos SKAT, så din forsikring og vægtafgift stopper øjeblikkeligt. Du skal blot aflevere nøglerne – vi tager os af resten.
